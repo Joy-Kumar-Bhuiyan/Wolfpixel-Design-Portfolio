@@ -85,7 +85,7 @@ src/
 
 1. **Clone the Repo**
    ```bash
-   git clone https://github.com/your-username/wolfpixel-portfolio.git
+   git clone https://github.com/nikhilhuh/Wolfpixel-Design-Portfolio.git
    ```
 2. **Install Dependencies**
    ```bash
