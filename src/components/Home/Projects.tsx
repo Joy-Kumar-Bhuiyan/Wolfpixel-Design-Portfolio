@@ -10,6 +10,7 @@ const projects = [
     stack: ["C#", "ASP.NET Core", "EF Core", "PostgreSQL", "React", "xUnit"],
     href: "https://github.com/Joy-Kumar-Bhuiyan/Assignment-SubmissionManagementSystem",
     link: "View source",
+    live: "https://assignment-submission-demo.onrender.com/",
     Icon: ClipboardCheck,
     flow: ["Assign", "Submit", "Grade"],
   },
@@ -45,7 +46,7 @@ export default function Projects() {
     <section className="wrap section" id="projects" aria-labelledby="work-heading">
       <h2 className="section-title" id="work-heading">Selected work.</h2>
       <div className="project-grid">
-        {projects.map(({ id, category, title, summary, details, stack, href, link, paper, Icon, flow }) => (
+        {projects.map(({ id, category, title, summary, details, stack, href, link, live, paper, Icon, flow }) => (
           <article className="project" key={id} id={id}>
             <div className={`project-visual ${id}`}>
               <Icon aria-hidden="true" size={42} strokeWidth={1.35} />
@@ -62,6 +63,7 @@ export default function Projects() {
               </ul>
               <details><summary>Project details</summary><p>{details}</p></details>
               <div className="profiles">
+                {live && <a className="text-link" href={live} aria-label={`Open live demo for ${title}`}>Open live demo <ArrowUpRight size={17} /></a>}
                 <a className="text-link" href={href} aria-label={`${link} for ${title}`}>{link} <ArrowUpRight size={17} /></a>
                 {paper && <a className="text-link" href={paper}>Read the paper <ArrowUpRight size={17} /></a>}
               </div>
