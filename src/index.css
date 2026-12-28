@@ -83,6 +83,8 @@ details p { margin-top: 8px; }
 .about-details dl { display: grid; grid-template-columns: 120px 1fr; gap: 8px 15px; }
 .about-details dt { font-weight: 650; }
 .about-details ul { list-style: none; padding: 0; }
+.judge-links { display: flex; flex-wrap: wrap; gap: 10px; }
+.judge-links a { border: 1px solid var(--rule); border-radius: 999px; padding: 7px 12px; text-decoration: none; background: #f6f5ef; }
 .contact { align-items: center; }
 .contact .section-title { margin-bottom: 12px; }
 .contact-actions { display: grid; justify-items: start; gap: 15px; }

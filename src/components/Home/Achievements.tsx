@@ -20,8 +20,8 @@ export default function Achievements() {
       <div><strong>3,000+</strong><span>Problems solved across online judges</span></div>
       <div><strong>Trainer</strong><span>DSA and problem solving · CSTE Club</span></div>
     </div>
-    <div className="standings-grid">{standings.map(([rank, contest, url]) =>
-      <a className="standing" key={contest} href={url} target="_blank" rel="noopener noreferrer"><strong>{rank} ↗</strong><span>{contest}</span></a>
+    <div className="standings-grid">{standings.map(([rank, contest]) =>
+      <div className="standing" key={contest}><strong>{rank}</strong><span>{contest}</span></div>
     )}</div>
     <p className="achievement-footnote">Problem setter and judge · Intra NSTU Programming Contest 2026</p>
   </section>;

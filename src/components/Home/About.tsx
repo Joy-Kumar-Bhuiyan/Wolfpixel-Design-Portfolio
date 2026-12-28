@@ -15,9 +15,12 @@ export default function About() {
           <div>
             <h3>Technical toolkit</h3>
             <dl>
-              <dt>Backend</dt><dd>C#, ASP.NET Core Web API, EF Core, REST, JWT</dd>
-              <dt>Data</dt><dd>SQL, PostgreSQL, Firebase</dd>
-              <dt>Testing & tooling</dt><dd>xUnit, OpenAPI, Git, GitHub Actions</dd>
+              <dt>Languages</dt><dd>C, C++, C#, Java, Python, JavaScript, TypeScript</dd>
+              <dt>Backend</dt><dd>ASP.NET Core Web API, EF Core, LINQ, REST APIs, JWT, RBAC</dd>
+              <dt>Frontend</dt><dd>React, HTML, CSS</dd>
+              <dt>Databases</dt><dd>SQL Server, PostgreSQL, MySQL, SQL</dd>
+              <dt>Core & tools</dt><dd>OOP, DSA, design patterns, xUnit, Swagger, Git, GitHub, Linux, Docker</dd>
+              <dt>Machine learning</dt><dd>YOLOv8, LSTM, LightGBM</dd>
             </dl>
           </div>
           <div>
@@ -28,6 +31,16 @@ export default function About() {
               <li>Competitive programming trainer at CSTE Club</li>
               <li>Problem setter and judge at NSTU contests</li>
             </ul>
+          </div>
+          <div>
+            <h3>Online judges</h3>
+            <div className="judge-links">
+              <a href="https://codeforces.com/profile/Crowned_Maverick">Codeforces</a>
+              <a href="https://www.codechef.com/users/joy_saha_cste">CodeChef</a>
+              <a href="https://atcoder.jp/users/Joy_saha">AtCoder</a>
+              <a href="https://toph.co/u/joysaha7062">Toph</a>
+              <a href="https://vjudge.net/user/JoySaha">VJudge</a>
+            </div>
           </div>
         </div>
       </div>
