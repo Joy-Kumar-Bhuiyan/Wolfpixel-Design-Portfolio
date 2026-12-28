@@ -24,5 +24,10 @@ export default function Achievements() {
       <div className="standing" key={contest}><strong>{rank}</strong><span>{contest}</span></div>
     )}</div>
     <p className="achievement-footnote">Problem setter and judge · Intra NSTU Programming Contest 2026</p>
+    <div className="prize-gallery" aria-label="Prize photos coming soon">
+      <h3>Moments from the stage.</h3>
+      <p>Prize ceremony photos will appear here.</p>
+      <div className="prize-slots" aria-hidden="true"><div></div><div></div><div></div></div>
+    </div>
   </section>;
 }

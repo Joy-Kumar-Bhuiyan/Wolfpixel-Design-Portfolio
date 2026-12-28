@@ -43,6 +43,8 @@ h1 { font-size: clamp(3rem, 8.4vw, 8rem); line-height: .91; margin-block: 20px 2
 .primary:hover { background: var(--accent); border-color: var(--accent); color: white; }
 .secondary:hover { border-color: var(--accent); }
 .blueprint { padding: clamp(23px, 4vw, 42px); color: #f0f4ec; border-radius: 18px 18px 0 0; background-color: #203b2f; background-image: linear-gradient(#ffffff0d 1px, transparent 1px), linear-gradient(90deg, #ffffff0d 1px, transparent 1px), radial-gradient(ellipse at top right, #3c6450, transparent 65%); background-size: 23px 23px, 23px 23px, auto; }
+.hero-portrait { display: block; width: 100%; max-height: 430px; object-fit: cover; object-position: center 36%; border-radius: 18px 18px 0 0; }
+.hero-portrait + .blueprint { border-radius: 0; }
 .blueprint .eyebrow { color: #c0e0c5; }
 .blueprint h2 { font: 700 clamp(1.85rem, 3.1vw, 3.05rem)/1.02 var(--display); letter-spacing: -.04em; margin-block: 13px 21px; }
 .blueprint ol { padding: 0; list-style: none; border-top: 1px solid #ffffff46; }
@@ -97,12 +99,18 @@ details p { margin-top: 8px; }
 .standing { border-top: 1px solid var(--rule); padding: 15px 4px; display: grid; gap: 5px; }
 .standing strong { font-size: 1.25rem; }
 .achievement-footnote { margin-top: 18px; }
+.prize-gallery { margin-top: 42px; padding-top: 24px; border-top: 1px solid var(--rule); }
+.prize-gallery h3 { font: 750 1.6rem var(--display); }
+.prize-gallery p { color: var(--muted); margin: 4px 0 18px; }
+.prize-slots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.prize-slots div { aspect-ratio: 4 / 3; border: 1px dashed #a9b5a9; border-radius: 16px; background: #e9ede3; }
 .footer-inner { min-height: 62px; font-size: .88rem; }
 @media (max-width: 880px) {
   .project-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .wrap { width: min(calc(100% - 44px), 1180px); }
 }
 @media (max-width: 650px) {
+  .prize-slots { gap: 8px; }
   .achievement-highlights, .standings-grid { grid-template-columns: 1fr 1fr; }
   .hero, .project-grid, .about-grid, .contact { grid-template-columns: 1fr; }
   .hero { gap: 33px; }

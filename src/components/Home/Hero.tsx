@@ -14,6 +14,7 @@ export default function Hero() {
         </div>
       </div>
       <div className="hero-proof">
+        <img className="hero-portrait" src="/joy-portrait.png" alt="Joy Kumar Bhuiyan" width="1122" height="1402" fetchPriority="high" />
         <div className="blueprint">
           <p className="eyebrow">Featured system</p>
           <h2>From assignment<br />to feedback.</h2>
