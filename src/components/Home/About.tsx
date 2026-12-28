@@ -8,7 +8,7 @@ export default function About() {
           <div className="education">
             <h3>B.Sc. in Computer Science and Telecommunication Engineering</h3>
             <p>Noakhali Science and Technology University</p>
-            <p>2022–2026 · CGPA 3.47 / 4.00</p>
+            <p>2022–2026 · CGPA 3.40 / 4.00</p>
           </div>
         </div>
         <div className="about-details">

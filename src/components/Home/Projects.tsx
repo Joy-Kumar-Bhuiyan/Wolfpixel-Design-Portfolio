@@ -44,7 +44,7 @@ const projects = [
 export default function Projects() {
   return (
     <section className="wrap section" id="projects" aria-labelledby="work-heading">
-      <h2 className="section-title" id="work-heading">Selected work.</h2>
+      <div className="section-intro"><div><p className="eyebrow">Built & shipped</p><h2 className="section-title" id="work-heading">Selected work.</h2></div><p>Projects that show how I design systems, handle data, and turn requirements into usable software.</p></div>
       <div className="project-grid">
         {projects.map(({ id, category, title, summary, details, stack, href, link, live, paper, Icon, flow }) => (
           <article className="project" key={id} id={id}>
