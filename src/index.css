@@ -87,12 +87,21 @@ details p { margin-top: 8px; }
 .contact .section-title { margin-bottom: 12px; }
 .contact-actions { display: grid; justify-items: start; gap: 15px; }
 .site-footer { border-block: 1px solid var(--rule) 0; }
+.achievement-highlights, .standings-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.achievement-highlights { margin-bottom: 24px; }
+.achievement-highlights > div { background: #e9ede3; padding: 22px; border-radius: 18px; display: grid; gap: 7px; }
+.achievement-highlights strong { font-size: clamp(1.6rem, 3vw, 2.5rem); line-height: 1; }
+.achievement-highlights span, .standing span, .achievement-footnote { color: var(--muted); }
+.standing { border-top: 1px solid var(--rule); padding: 15px 4px; display: grid; gap: 5px; }
+.standing strong { font-size: 1.25rem; }
+.achievement-footnote { margin-top: 18px; }
 .footer-inner { min-height: 62px; font-size: .88rem; }
 @media (max-width: 880px) {
   .project-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .wrap { width: min(calc(100% - 44px), 1180px); }
 }
 @media (max-width: 650px) {
+  .achievement-highlights, .standings-grid { grid-template-columns: 1fr 1fr; }
   .hero, .project-grid, .about-grid, .contact { grid-template-columns: 1fr; }
   .hero { gap: 33px; }
   h1 { font-size: clamp(3.1rem, 12.5vw, 5rem); }

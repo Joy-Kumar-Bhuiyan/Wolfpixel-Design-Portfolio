@@ -8,6 +8,7 @@ export const profile = {
 
 export const sections = [
   { label: "Work", id: "projects" },
+  { label: "Achievements", id: "achievements" },
   { label: "About", id: "about" },
   { label: "Contact", id: "contact" },
 ];
