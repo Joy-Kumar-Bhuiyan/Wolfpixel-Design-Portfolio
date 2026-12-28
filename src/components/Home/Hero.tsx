@@ -6,12 +6,14 @@ export default function Hero() {
     <section className="hero wrap" aria-labelledby="intro">
       <div className="hero-copy">
         <p className="eyebrow">C# / .NET Backend Developer</p>
+        <p className="availability"><span /> Open to graduate software engineering roles</p>
         <h1 id="intro">Joy Kumar<br />Bhuiyan<span>.</span></h1>
         <p className="intro">I build APIs and the workflows behind them, from role-based assignment submission to real-time safety alerts.</p>
         <div className="actions">
           <a className="button primary" href="#projects">Explore my work <ArrowDown size={17} /></a>
           <a className="button secondary" href="#contact">Get in touch <ArrowUpRight size={17} /></a>
         </div>
+        <div className="hero-credentials"><div><strong>51st</strong><span>ICPC Dhaka 2025</span></div><div><strong>IEEE</strong><span>Published co-author</span></div><div><strong>3,000+</strong><span>Problems solved</span></div></div>
       </div>
       <div className="hero-proof">
         <img className="hero-portrait" src="/joy-portrait.png" alt="Joy Kumar Bhuiyan" width="1122" height="1402" fetchPriority="high" />
