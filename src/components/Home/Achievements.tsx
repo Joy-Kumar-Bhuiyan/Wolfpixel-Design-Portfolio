@@ -70,6 +70,7 @@ export default function Achievements() {
         <p>Prize ceremony photos coming soon.</p>
         <div
           className="prize-slots"
+          role="group"
           aria-label="Three reserved spaces for prize ceremony photos"
         >
           <div />
