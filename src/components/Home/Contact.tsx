@@ -1,19 +1,48 @@
-import { ArrowUpRight, Mail } from "lucide-react";
+import { useState } from "react";
+import { Mail, Copy } from "lucide-react";
 import { profile } from "../../profile";
-
 export default function Contact() {
+  const [message, setMessage] = useState("");
+  async function copy() {
+    try {
+      await navigator.clipboard.writeText(profile.email);
+      setMessage("Email copied.");
+    } catch {
+      setMessage("Copy unavailable. Select the email address above.");
+    }
+  }
   return (
-    <section className="wrap section contact" id="contact" aria-labelledby="contact-heading">
+    <section
+      className="wrap section contact"
+      id="contact"
+      aria-labelledby="contact-heading"
+    >
       <div>
-        <h2 className="section-title" id="contact-heading">Get in touch.</h2>
-        <p>I’m interested in C#/.NET backend and software engineering roles.</p>
+        <p className="eyebrow">08 / Let’s connect</p>
+        <h2 className="section-title" id="contact-heading">
+          Let’s build
+          <br />
+          something useful.
+        </h2>
+        <p>
+          Open to entry-level C#/.NET backend and software engineering roles.
+        </p>
+        <p>Chattogram, Bangladesh</p>
       </div>
       <div className="contact-actions">
-        <a className="button primary" href={`mailto:${profile.email}`}><Mail size={18} /> {profile.email}</a>
+        <a className="button primary" href={`mailto:${profile.email}`}>
+          <Mail size={18} />
+          {profile.email}
+        </a>
+        <button className="button secondary" onClick={copy}>
+          <Copy size={16} />
+          Copy email
+        </button>
+        <p role="status">{message}</p>
         <div className="profiles">
-          {([["GitHub", profile.github], ["LinkedIn", profile.linkedin], ["Codeforces", profile.codeforces]]).map(([label, href]) => (
-            <a className="text-link" href={href} key={label}>{label} <ArrowUpRight size={15} /></a>
-          ))}
+          <a href={profile.github}>GitHub</a>
+          <a href={profile.linkedin}>LinkedIn</a>
+          <a href={profile.codeforces}>Codeforces</a>
         </div>
       </div>
     </section>
