@@ -46,6 +46,18 @@ export default function Timeline() {
               CGPA <strong>3.47 / 4.00</strong>
             </p>
           </article>
+          <article>
+            <span>2020</span>
+            <h3>Higher Secondary Certificate (HSC)</h3>
+            <p>Bakalia Government College</p>
+            <p className="education-result">GPA <strong>5.00 / 5.00</strong></p>
+          </article>
+          <article>
+            <span>2018</span>
+            <h3>Secondary School Certificate (SSC)</h3>
+            <p>Postar Par City Corporation Boys’ High School</p>
+            <p className="education-result">GPA <strong>5.00 / 5.00</strong></p>
+          </article>
         </div>
       </section>
     </>
