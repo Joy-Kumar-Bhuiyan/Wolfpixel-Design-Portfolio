@@ -8,7 +8,7 @@ const standings = [
   ["59th", "MU CSE Fest IUPC 2025", "https://toph.co/c/inter-university-mu-cse-fest-2025/standings"],
   ["60th", "CUET IUPC 2025", "https://toph.co/c/cuet-iupc-2025/standings"],
   ["90th", "UIU IUPC 2025", "https://bapsoj.org/contests/uiu-inter-university-programming-contest-2025/standings"],
-  ["92nd", "KUET IUPC 2025"],
+  ["92nd", "KUET IUPC 2025", "https://bapsoj.org/contests/miaki-presents-kuet-iupc-onsite-2025/standings"],
 ];
 export default function Achievements() {
   return (
