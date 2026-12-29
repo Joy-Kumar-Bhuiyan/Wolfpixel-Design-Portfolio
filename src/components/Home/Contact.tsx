@@ -27,7 +27,7 @@ export default function Contact() {
         <p>
           Open to entry-level C#/.NET backend and software engineering roles.
         </p>
-        <p>Chattogram, Bangladesh</p>
+        <p>Chattogram, Bangladesh · Open to work anywhere</p>
       </div>
       <div className="contact-actions">
         <a className="button primary" href={`mailto:${profile.email}`}>

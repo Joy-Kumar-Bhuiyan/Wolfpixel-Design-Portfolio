@@ -1,5 +1,5 @@
 const groups = [
-  ["Languages", ["C# · primary", "C++", "C", "Java"], ["JavaScript", "Python"]],
+  ["Languages", ["C++ · primary", "C#", "C", "Java"], ["JavaScript", "Python"]],
   [
     "Backend",
     ["ASP.NET Core Web API", "REST APIs", "EF Core", "LINQ", "JWT", "RBAC"],

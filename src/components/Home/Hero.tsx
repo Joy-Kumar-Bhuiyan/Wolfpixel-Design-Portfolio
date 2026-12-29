@@ -1,6 +1,5 @@
 import { ArrowDown, Mail } from "lucide-react";
-import { profile } from "../../profile";
-import { Count, TypedRole } from "./AnimatedText";
+import { TypedRole } from "./AnimatedText";
 export default function Hero() {
   return (
     <section className="hero wrap" id="hero" aria-labelledby="intro">
@@ -16,15 +15,9 @@ export default function Hero() {
         <div className="entrance e3">
           <TypedRole />
           <p className="intro">
-            Secure APIs. Thoughtful systems.
-            <br />A competitive programmer’s mindset.
+            I turn complex problems into clear, reliable software.
+            <br />C++ for problem solving. C#/.NET for backend engineering.
           </p>
-          <a className="expert-badge" href={profile.codeforces}>
-            Codeforces Expert{" "}
-            <span>
-              · Max <Count value={1610} />
-            </span>
-          </a>
         </div>
         <div className="actions entrance e4">
           <a className="button primary" href="#projects">
@@ -35,7 +28,7 @@ export default function Hero() {
           </a>
         </div>
         <p className="hero-location entrance e4">
-          Chattogram, Bangladesh · Open to graduate roles
+          Chattogram, Bangladesh · Open to work anywhere
         </p>
       </div>
       <div className="hero-proof entrance e5">

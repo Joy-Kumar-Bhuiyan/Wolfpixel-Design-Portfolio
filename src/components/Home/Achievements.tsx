@@ -66,11 +66,11 @@ export default function Achievements() {
             <p>Problems solved across online judges</p>
             <p className="cp-description">Explore my contest history and problem-solving practice across these platforms.</p>
         <div className="judge-links" role="group" aria-label="Online judge profiles">
-          <a href={profile.codeforces}>Codeforces</a>
-          <a href="https://www.codechef.com/users/joy_saha_cste">CodeChef</a>
-          <a href="https://atcoder.jp/users/Joy_saha">AtCoder</a>
-          <a href="https://toph.co/u/joysaha7062">Toph</a>
-          <a href="https://vjudge.net/user/JoySaha">VJudge</a>
+          <a href={profile.codeforces}><span>Codeforces</span><small>Crowned_Maverick</small></a>
+          <a href="https://www.codechef.com/users/joy_saha_cste"><span>CodeChef</span><small>joy_saha_cste</small></a>
+          <a href="https://atcoder.jp/users/Joy_saha"><span>AtCoder</span><small>Joy_saha</small></a>
+          <a href="https://toph.co/u/joysaha7062"><span>Toph</span><small>joysaha7062</small></a>
+          <a href="https://vjudge.net/user/JoySaha"><span>VJudge</span><small>JoySaha</small></a>
         </div>
           </div>
         </div>
