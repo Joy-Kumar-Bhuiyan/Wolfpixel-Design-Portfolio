@@ -1,13 +1,13 @@
 import { Count } from "./AnimatedText";
 import { profile } from "../../profile";
 const standings = [
-  ["8th", "NWU CSE Fest IUPC"],
-  ["16th", "IIUC Tech Fest IUPC"],
-  ["25th", "SUST CSE Fest IUPC"],
-  ["56th", "DUET IUPC 2025"],
-  ["59th", "MU CSE Fest IUPC 2025"],
-  ["60th", "CUET IUPC 2025"],
-  ["90th", "UIU IUPC 2025"],
+  ["8th", "NWU CSE Fest IUPC", "https://www.coderoj.com/c/nwu-cse-fest-2025/standings"],
+  ["16th", "IIUC Tech Fest IUPC", "https://toph.co/c/inter-university-iiuc-tech-fest-2025/standings"],
+  ["25th", "SUST CSE Fest IUPC", "https://toph.co/c/sust-inter-university-2026/standings"],
+  ["56th", "DUET IUPC 2025", "https://toph.co/c/duet-inter-university-iupc-2025/standings"],
+  ["59th", "MU CSE Fest IUPC 2025", "https://toph.co/c/inter-university-mu-cse-fest-2025/standings"],
+  ["60th", "CUET IUPC 2025", "https://toph.co/c/cuet-iupc-2025/standings"],
+  ["90th", "UIU IUPC 2025", "https://bapsoj.org/contests/uiu-inter-university-programming-contest-2025/standings"],
   ["92nd", "KUET IUPC 2025"],
 ];
 export default function Achievements() {
@@ -24,28 +24,28 @@ export default function Achievements() {
       <div className="achievement-highlights">
         <div className="achievement-expert" data-reveal>
           <span>Codeforces</span>
-          <strong>Expert</strong>
+          <strong><a href={profile.codeforces}>Expert</a></strong>
           <span>
             Max rating <Count value={1610} />
           </span>
         </div>
         <div data-reveal>
           <span>ICPC Dhaka Regional 2025</span>
-          <strong>51st</strong>
+          <strong><a href="https://icpc.global/regionals/finder/Dhaka-2026/standings">51st</a></strong>
         </div>
         <div data-reveal>
           <span>EEE Day 2026 Programming Contest</span>
-          <strong>Winner</strong>
+          <strong><a href="https://toph.co/contests/training/u8dhbfx/standings">Winner</a></strong>
         </div>
         <div data-reveal>
           <span>CoU Divisional IUPC</span>
-          <strong>1st runner-up</strong>
+          <strong><a href="https://coderoj.com/c/cou-iupc-2025-div/standings">1st runner-up</a></strong>
         </div>
       </div>
       <div className="standings-grid">
-        {standings.map(([rank, title]) => (
+        {standings.map(([rank, title, url]) => (
           <div className="standing" key={title} data-reveal>
-            <strong>{rank}</strong>
+            <strong>{url ? <a href={url}>{rank}</a> : rank}</strong>
             <span>{title}</span>
           </div>
         ))}
