@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Mail, Copy } from "lucide-react";
+import { Mail, Copy, Phone } from "lucide-react";
 import { profile } from "../../profile";
 export default function Contact() {
   const [message, setMessage] = useState("");
@@ -38,11 +38,11 @@ export default function Contact() {
           <Copy size={16} />
           Copy email
         </button>
+        <a className="button secondary" href="tel:+8801628687062"><Phone size={18} />01628687062</a>
         <p role="status">{message}</p>
         <div className="profiles">
           <a href={profile.github}>GitHub</a>
           <a href={profile.linkedin}>LinkedIn</a>
-          <a href={profile.codeforces}>Codeforces</a>
         </div>
       </div>
     </section>

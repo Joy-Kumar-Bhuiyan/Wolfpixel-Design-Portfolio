@@ -12,7 +12,7 @@ export default function Timeline() {
         </h2>
         <div className="timeline" data-reveal>
           <article>
-            <span>CSTE Club</span>
+            <span>2025 · CSTE Club</span>
             <h3>Competitive Programming Trainer</h3>
             <p>Workshops on data structures, algorithms and problem solving.</p>
           </article>
@@ -42,6 +42,7 @@ export default function Timeline() {
             <span>March 2022 – September 2026</span>
             <h3>B.Sc. in Computer Science and Telecommunication Engineering</h3>
             <p>Noakhali Science and Technology University</p>
+            <p className="institution-location">Noakhali, Bangladesh</p>
             <p className="education-result">
               CGPA <strong>3.47 / 4.00</strong>
             </p>
@@ -50,12 +51,14 @@ export default function Timeline() {
             <span>2020</span>
             <h3>Higher Secondary Certificate (HSC)</h3>
             <p>Bakalia Government College</p>
+            <p className="institution-location">Chittagong, Bangladesh</p>
             <p className="education-result">GPA <strong>5.00 / 5.00</strong></p>
           </article>
           <article>
             <span>2018</span>
             <h3>Secondary School Certificate (SSC)</h3>
             <p>Postar Par City Corporation Boys’ High School</p>
+            <p className="institution-location">Chittagong, Bangladesh</p>
             <p className="education-result">GPA <strong>5.00 / 5.00</strong></p>
           </article>
         </div>

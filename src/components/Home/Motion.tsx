@@ -1,5 +1,22 @@
 import { useEffect, useRef, useState } from "react";
 export default function Motion() {
+  useEffect(() => {
+    const lines = document.querySelectorAll<HTMLElement>(".timeline");
+    let frame = 0;
+    const update = () => {
+      frame = 0;
+      lines.forEach(line => {
+        const r = line.getBoundingClientRect();
+        const progress = matchMedia("(prefers-reduced-motion: reduce)").matches ? 1 : Math.max(0, Math.min(1, (innerHeight * .72 - r.top) / r.height));
+        line.style.setProperty("--line-progress", String(progress));
+      });
+    };
+    const queue = () => { if (!frame) frame = requestAnimationFrame(update); };
+    update();
+    addEventListener("scroll", queue, { passive: true });
+    addEventListener("resize", queue);
+    return () => { cancelAnimationFrame(frame); removeEventListener("scroll", queue); removeEventListener("resize", queue); };
+  }, []);
   const canvas = useRef<HTMLCanvasElement>(null);
   const [enabled, setEnabled] = useState(
     () => !window.matchMedia("(prefers-reduced-motion: reduce)").matches,

@@ -633,6 +633,11 @@ body {
   flex-wrap: wrap;
   gap: 10px;
 }
+.cp-practice .judge-links { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 10px; }
+.cp-practice .judge-links a { display: flex; align-items: center; min-height: 54px; border-radius: 12px; padding: 12px 16px; font-weight: 600; transition: transform .2s, border-color .2s, background .2s; }
+.cp-practice .judge-links a:first-child { grid-column: 1 / -1; background: var(--accent-soft); border-color: var(--accent); }
+.cp-practice .judge-links a:hover { transform: translateY(-3px); border-color: var(--accent); background: var(--accent-soft); }
+.institution-location { font-size: .85rem; margin-top: 4px; }
 .judge-links a {
   padding: 8px 13px;
   border: 1px solid var(--rule);
@@ -711,11 +716,11 @@ body {
   width: 2px;
   background: var(--accent);
   transform-origin: top;
-  transform: scaleY(0);
-  transition: transform 1.2s ease;
+  transform: scaleY(var(--line-progress, 0));
+  transition: transform .15s linear;
 }
 .timeline.revealed::before {
-  transform: scaleY(1);
+  transform: scaleY(var(--line-progress, 0));
 }
 .timeline article {
   position: relative;
