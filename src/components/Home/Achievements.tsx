@@ -50,21 +50,31 @@ export default function Achievements() {
           </div>
         ))}
       </div>
-      <div className="judge-panel">
-        <div>
-          <strong>
-            <Count value={3000} suffix="+" />
-          </strong>
-          <p>Problems solved across online judges</p>
-        </div>
-        <div className="judge-links">
+      <section className="cp-section" id="competitive-programming" aria-labelledby="cp-heading">
+        <p className="eyebrow">Online judge profiles</p>
+        <h3 id="cp-heading">Competitive Programming</h3>
+        <div className="cp-grid">
+          <article className="cf-profile" aria-label="Codeforces profile" data-reveal>
+            <div className="cf-heading"><span className="cf-monogram" aria-hidden="true">CF</span><span>Codeforces<span className="cf-rank">Expert</span></span></div>
+            <h4><a href={profile.codeforces}>Crowned_Maverick</a></h4>
+            <p>Joy Kumar Bhuiyan · NSTU</p>
+            <div className="cf-stat"><strong><Count value={1610} /></strong><span>Peak contest rating</span></div>
+            <a className="text-link" href={profile.codeforces}>View Codeforces profile</a>
+          </article>
+          <div className="cp-practice">
+            <strong className="cp-total"><Count value={3000} suffix="+" /></strong>
+            <p>Problems solved across online judges</p>
+            <p className="cp-description">Explore my contest history and problem-solving practice across these platforms.</p>
+        <div className="judge-links" role="group" aria-label="Online judge profiles">
           <a href={profile.codeforces}>Codeforces</a>
           <a href="https://www.codechef.com/users/joy_saha_cste">CodeChef</a>
           <a href="https://atcoder.jp/users/Joy_saha">AtCoder</a>
           <a href="https://toph.co/u/joysaha7062">Toph</a>
           <a href="https://vjudge.net/user/JoySaha">VJudge</a>
         </div>
-      </div>
+          </div>
+        </div>
+      </section>
       <div className="prize-gallery">
         <h3>Moments from the stage.</h3>
         <p>Prize ceremony photos coming soon.</p>

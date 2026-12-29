@@ -15,6 +15,23 @@
   font-synthesis: none;
   color-scheme: light;
 }
+.cp-section { margin-top: 44px; padding-top: 32px; border-top: 1px solid var(--rule); }
+.cp-section > h3 { font: 750 clamp(1.8rem, 3vw, 2.6rem)/1.15 var(--display); letter-spacing: -.035em; margin-bottom: 24px; }
+.cp-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+.cf-profile { padding: 30px; border: 1px solid var(--rule); border-radius: 22px; background: var(--surface); }
+.cf-heading { display: flex; align-items: center; gap: 14px; font-weight: 600; }
+.cf-monogram { display: grid; place-items: center; width: 52px; height: 52px; background: var(--accent-soft); color: var(--accent); border-radius: 14px; font: 800 1.25rem var(--display); }
+.cf-rank { display: block; color: var(--accent); font-size: .85rem; }
+.cf-profile h4 { font: 750 clamp(1.4rem, 3vw, 2rem) var(--display); overflow-wrap: anywhere; margin: 24px 0 8px; }
+.cf-profile h4 a { text-decoration-thickness: 1px; }
+.cf-profile > p, .cf-stat span, .cp-practice > p { color: var(--muted); }
+.cf-stat { display: flex; align-items: baseline; flex-wrap: wrap; gap: 12px; margin: 24px 0; padding-top: 20px; border-top: 1px solid var(--rule); }
+.cf-stat strong { font: 800 2.4rem var(--display); }
+.cf-stat span { font-size: .85rem; }
+.cp-practice { align-self: center; padding: 24px; }
+.cp-total { font: 800 3.2rem var(--display); letter-spacing: -.04em; }
+.cp-description { margin: 20px 0; max-width: 37ch; }
+@media(max-width:720px) { .cp-grid { grid-template-columns: 1fr; gap: 12px; } .cf-profile { padding: 24px; } .cp-practice { padding: 16px 0; } }
 :root[data-theme="dark"] {
   --paper: #0b1523;
   --surface: #111f31;
